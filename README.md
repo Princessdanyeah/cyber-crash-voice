@@ -1,4 +1,4 @@
-# سايبر كراش: مهمة الحماية — أصوات الحكايات
+# سايبر كاش: مهمة الحماية — أصوات الحكايات
 
 تسجيلات الحكواتي لحكايات اللعبة: حكاية البداية، وحكاية كل جزيرة ونهايتها. كل ملف في مجلد `v` جملة واحدة.
 
@@ -9,6 +9,6 @@
 
 ---
 
-Storyteller recordings for the game *Cyber Crash: Shield Mission*. Each file in `v` is one line of a tale.
+Storyteller recordings for the game *Cyber Cash: Shield Mission*. Each file in `v` is one line of a tale.
 
 All rights reserved © 2026 — Danyeah Alhindi | دانيه الهندي · Cybersecurity & AI Specialist
