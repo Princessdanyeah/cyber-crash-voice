@@ -1,4 +1,4 @@
-# سيبراندو: حُرّاس الشفرة — أصوات الحكايات
+# سيبراندو: حُرّاس العالم الرقمي — أصوات الحكايات
 
 تسجيلات الحكواتي لحكايات اللعبة: حكاية البداية، وحكاية كل جزيرة ونهايتها. كل ملف في مجلد `v` جملة واحدة.
 
@@ -9,6 +9,6 @@
 
 ---
 
-Storyteller recordings for the game *Cybrando: Guardians of the Code*. Each file in `v` is one line of a tale.
+Storyteller recordings for the game *Cybrando: Guardians of the Digital World*. Each file in `v` is one line of a tale.
 
 All rights reserved © 2026 — Danyeah Alhindi | دانيه الهندي · Cybersecurity & AI Specialist
